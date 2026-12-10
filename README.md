@@ -1,2 +1,2 @@
 # Proyecto-Final-Descubrimiento-acelerado-de-puntos-cu-nticos-
-En este repository se encuentra el trabajo que se desarrolló para obtener la propuesta de la relación Cd:Te y del tiempo 
+En este repository se encuentra el trabajo que se desarrolló por medio de machine learning aplicados a dos bases de datos (Baum et al., J. Phys. Chem. C 2020 , Fonseca et al., J. Chem. Phys. 2023) para obtener la propuesta para la síntesis de Quantum dots. La propuesta se desarrolló en base a las condiciones ya propuestas anteriormente y lo que se propusó fue la modificación de la relación cadmio ligante y el tiempo de síntesis. 
